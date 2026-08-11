@@ -1,0 +1,52 @@
+body {
+    background-color: rgb(69, 96, 104);
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.vitrine-roupas {
+    columns: 4;
+    column-gap: 20px;
+    padding: 20px;
+}
+
+h1 {
+    font-family: "Mea Culpa", cursive;
+    text-align: center;
+}
+
+.vitrine-roupas img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    break-inside: avoid;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.vitrine-roupas img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+    .vitrine-roupas {
+        columns: 3;
+    }
+}
+
+@media (max-width: 768px) {
+    .vitrine-roupas {
+        columns: 2;
+    }
+}
+
+@media (max-width: 480px) {
+    .vitrine-roupas {
+        columns: 1;
+    }
+}

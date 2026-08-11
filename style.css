@@ -1,0 +1,60 @@
+body{
+    background-color: rgb(188, 182, 188);
+    padding: 10px;
+    border: #1d4ed8;
+    font-size: smaller;
+    font-family: Arial, Helvetica, sans-serif;
+    
+  }
+
+header{
+  text-align: center;
+  padding: 24px;
+  margin-left: 2px;
+}
+
+
+img{border-radius: 16px;}
+
+.botao-interativo {
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer; 
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  text-align: center;
+}
+
+.botao-interativo:hover {
+  background-color: #ffffff;
+  transform: scale(9.9); 
+  color: black;
+}
+
+
+img {
+    display: block;
+    margin: 0 auto;
+}
+
+
+h1{
+  padding: left 90px;
+  font-family: Arial, Helvetica, sans-serif;  
+  text-align: center;
+}
+
+a{
+  font-family: Arial, Helvetica, sans-serif;
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+}
+
+
+p{
+  text-align: center;
+}
